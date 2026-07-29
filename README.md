@@ -58,4 +58,4 @@ Tkinter Image Editor/
 
 ## 👨‍💻 Author
 
-Akshay Srivastava
+Akachya Srivastava
